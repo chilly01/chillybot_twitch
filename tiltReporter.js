@@ -17,8 +17,8 @@ const options = {
     }, 
     channels: [channel]
   };   
-let leaderboard = "F:\\files\\leaderboard.txt"; 
-let tpfile = "C:\\Users\\Cody Hillyard\\AppData\\Local\\MarblesOnStream\\Saved\\SaveGames\\LastTiltLevelPlayers.csv"; 
+let leaderboard = "C:\\Users\\codyh\\files\\leaderboard.txt"; 
+let tpfile = "C:\\Users\\codyh\\AppData\\Local\\MarblesOnStream\\Saved\\SaveGames\\LastTiltLevelPlayers.csv"; 
 
 const client = new tmi.Client(options); 
 client.connect().catch(console.error); 
@@ -86,6 +86,7 @@ function levelComplete(filename){
         console.log(err); 
       } else {
         end = true; 
+        console.log(`Leaderboard updated: \r\n${lb}`);
       }
     }); 
   }

@@ -1,7 +1,5 @@
-
-const pts = require('./pointManager'); 
-const PointManager = pts.PointManager; 
-const pm = new PointManager(); 
+ 
+const pm = null; 
 const _ = require('lodash'); 
 var player = require('play-sound')(opts = {}); 
 const morals = require('./data/w-morals.json'); 
@@ -20,12 +18,12 @@ const options = {
       username, password
     }, 
     channels: [channel, // use other channels only if you are allowed
-  // "dewinblack", 
+   "dewinblack", 
   // "broncomomma",
 ]}; 
 
 // get players into memory 
-pm.getAllPlayers(); 
+//pm.getAllPlayers(); 
 
 // globals for session
 var myMessages = 0;
@@ -59,14 +57,14 @@ client.on('message', (channel, user, message, self) =>{
         client.say(channel, `*** WELCOME IN ${user.username} ***`); 
       }
        
-      pm.setPlayer(user.username, channel); 
+      //pm.setPlayer(user.username, channel); 
     }
 
     for (let m = 0; m < messArray.length; m++){
       switch(messArray[m]){
-  // chilly chips management 
+  /*chilly chips management 
         case '!slots_new': 
-          reply =  pm.slots(user.username); 
+          //reply =  pm.slots(user.username); 
           sayMessage = true; 
         break;
         case '!add':
@@ -83,6 +81,7 @@ client.on('message', (channel, user, message, self) =>{
           reply =  pm.getPlayer(user.username); 
           sayMessage = true; 
           break; 
+        */
         case '!claim': 
           reply = "under construction"; 
           sayMessage = true; 
@@ -93,7 +92,7 @@ client.on('message', (channel, user, message, self) =>{
           break;
         case '!tiltpoints' : 
         case '!tps' :
-         reply = pm.getTiltpoints(user.username, client, channel); 
+         //reply = pm.getTiltpoints(user.username, client, channel); 
          break; 
   // chat actions 
         case '!help': 

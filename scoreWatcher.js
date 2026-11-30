@@ -5,7 +5,7 @@
 const fs = require('fs');
 const pts = require('./pointManager'); 
 const PointManager = pts.PointManager; 
-const pm = new PointManager(); 
+//const pm = new PointManager(); 
 const _ = require('lodash'); 
 const tmi = require('tmi.js'), 
   {channel, username, password, filepath, filepathb } = require('./settings/t-settings.json'); 
@@ -58,7 +58,7 @@ let leaderboard = {};
         let name = messArray[2]; 
         totalScore += score;  
         updateLeaderboard(name, score, messArray[5]);  
-        pm.setRacePlayerPoints(name, score, racecount); 
+        //pm.setRacePlayerPoints(name, score, racecount); 
         streamMessage += ` * ${placeText} ${messArray[2]} - (${score}) points * --`; 
       }
       place++;
